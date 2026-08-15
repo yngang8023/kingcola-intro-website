@@ -1,3 +1,5 @@
+
+
 # KingCola-ICG 官网
 
 ## 项目概述
@@ -52,6 +54,10 @@ npm run dev
 # 构建生产版本
 pnpm build
 npm run build
+
+# 预览构建结果
+pnpm preview
+npm run preview
 
 # 代码质量检查
 pnpm lint
